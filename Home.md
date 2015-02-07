@@ -13,7 +13,7 @@
  * [[2.9. mHealth DevicePlugin Support Profile]]
  * [[2.10. Sony SmartWatch DevicePlugin Support Profile]]
  * [[2.11. Android Wear DevicePlugin Support Profile]]
-* [[3.Device Connect iOS Message API Specification]]
+* [[3.Device Connect RESTful API Specification]]
  * [[3.1.Authorization]]
  * [[3.2.Battery]]
  * [[3.3.Connect]]
