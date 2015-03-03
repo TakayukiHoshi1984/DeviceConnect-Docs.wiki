@@ -1,7 +1,7 @@
 ## 目次
 
-* [[1. Term Definition]]
-* [[2.DevicePlugin's Support Profile]]
+* [[1.用語定義]]
+* [[2.デバイスプラグインサポートProfile一覧]]
  * [[2.1. ChromeCast DevicePlugin Support Profile]]
  * [[2.2. DicePlus DevicePlugin Support Profile]]
  * [[2.3. Host DevicePlugin Support Profile]]
