@@ -16,3 +16,4 @@
  * [[2.12. HeartRate(BLE) DevicePlugin  Support Profile]]
  * [[2.13. HVC DevicePlugin Support Profile]]
  * [[2.14. Theta DevicePlugin Support Profile]]
+ * [[2.15. AllJoyn(Light) DevicePlugin Support Profile]]
