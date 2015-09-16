@@ -16,3 +16,4 @@
  * [[2.14. Theta DevicePlugin Support Profile]]
  * [[2.15. AllJoyn(Light) DevicePlugin Support Profile]]
  * [[2.16. F-PLUG DevicePlugin Support Profile]]
+ * [[2.17. Kadecot DevicePlugin Support Profile]]
