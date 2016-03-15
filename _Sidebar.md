@@ -18,3 +18,7 @@
  * [[2.16. F-PLUG DevicePlugin Support Profile]]
  * [[2.17. Kadecot DevicePlugin Support Profile]]
  * [[2.18. Linking DevicePlugin Support Profile]]
+ * [[2.19. HVC-C2W DevicePlugin Support Profile]]
+ * [[2.20. HVC-P DevicePlugin Support Profile]]
+ * [[2.21. UVC-DevicePlugin-Support-Profile]]
+ * [[2.22. WebRTC DevicePlugin Support Profile]]
