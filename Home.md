@@ -24,3 +24,4 @@
  * [[2.20. HVC-P DevicePlugin Support Profile]]
  * [[2.21. UVC-DevicePlugin-Support-Profile]]
  * [[2.22. WebRTC DevicePlugin Support Profile]]
+ * [[2.23. Fabo DevicePlugin Support Profile]]
