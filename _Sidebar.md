@@ -23,4 +23,5 @@
  * [[2.21. UVC-DevicePlugin-Support-Profile]]
  * [[2.22. WebRTC DevicePlugin Support Profile]]
  * [[2.23. Fabo DevicePlugin Support Profile]]
+ * [[2.24. Hitoe DevicePlugin  Support Profile]]
 * [[3. Device Plug-in OS Support Version]]
