@@ -24,4 +24,6 @@
  * [[2.22. WebRTC DevicePlugin Support Profile]]
  * [[2.23. Fabo DevicePlugin Support Profile]]
  * [[2.24. Hitoe DevicePlugin  Support Profile]]
+ * [[2.25. SlackMessageHook DevicePlugin Support Profile]]
+ * [[2.26. AWSIoT DevicePlugin Support Profile]]
 * [[3. Device Plug-in OS Support Version]]
