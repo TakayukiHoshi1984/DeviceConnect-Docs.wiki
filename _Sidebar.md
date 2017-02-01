@@ -1,29 +1,30 @@
 * [[1. Term Definition]]
-* [[2.DevicePlugin's Support Profile]]
- * [[2.1. ChromeCast DevicePlugin Support Profile]]
- * [[2.2. DicePlus DevicePlugin Support Profile]]
- * [[2.3. Host DevicePlugin Support Profile]]
- * [[2.4. Hue DevicePlugin Support Profile]]
- * [[2.5. IRKit DevicePlugin Support Profile]]
- * [[2.6. Pebble DevicePlugin Support Profile]]
- * [[2.7. SonyCamera DevicePlugin Support Profile]]
- * [[2.8. Sphero DevicePlugin Support Profile]]
- * [[2.9. mHealth DevicePlugin Support Profile]]
- * [[2.10. Sony SmartWatch DevicePlugin Support Profile]]
- * [[2.11. Android Wear DevicePlugin Support Profile]]
- * [[2.12. HeartRate(BLE) DevicePlugin  Support Profile]]
- * [[2.13. HVC DevicePlugin Support Profile]]
- * [[2.14. Theta DevicePlugin Support Profile]]
- * [[2.15. AllJoyn(Light) DevicePlugin Support Profile]]
- * [[2.16. F-PLUG DevicePlugin Support Profile]]
- * [[2.17. Kadecot DevicePlugin Support Profile]]
- * [[2.18. Linking DevicePlugin Support Profile]]
- * [[2.19. HVC-C2W DevicePlugin Support Profile]]
- * [[2.20. HVC-P DevicePlugin Support Profile]]
- * [[2.21. UVC-DevicePlugin-Support-Profile]]
- * [[2.22. WebRTC DevicePlugin Support Profile]]
- * [[2.23. Fabo DevicePlugin Support Profile]]
- * [[2.24. Hitoe DevicePlugin  Support Profile]]
- * [[2.25. SlackMessageHook DevicePlugin Support Profile]]
- * [[2.26. AWSIoT DevicePlugin Support Profile]]
+* [[2. Specification]]
+* [[3.DevicePlugin's Support Profile]]
+ * [AllJoyn(Light)](DevicePluginSupportProfiles/AllJoyn.md)
+ * [Android Wear](DevicePluginSupportProfiles/Android-Wear.md)
+ * [AWSIoT](DevicePluginSupportProfiles/AWSIoT.md)
+ * [ChromeCast](DevicePluginSupportProfiles/ChromeCast.md)
+ * [DicePlus](DevicePluginSupportProfiles/DicePlus.md)
+ * [F-PLUG](DevicePluginSupportProfiles/F-PLUG.md)
+ * [Fabo](DevicePluginSupportProfiles/Fabo.md)
+ * [HeartRate(BLE)](DevicePluginSupportProfiles/HeartRate-BLE.md)
+ * [Hitoe](DevicePluginSupportProfiles/Hitoe.md)
+ * [Host](DevicePluginSupportProfiles/Host.md)
+ * [Hue](DevicePluginSupportProfiles/Hue.md)
+ * [HVC-C2W](DevicePluginSupportProfiles/HVC-C2W.md)
+ * [HVC-P](DevicePluginSupportProfiles/HVC-P.md)
+ * [HVC](DevicePluginSupportProfiles/HVC.md)
+ * [IRKit](DevicePluginSupportProfiles/IRKit.md)
+ * [Kadecot](DevicePluginSupportProfiles/Kadecot.md)
+ * [Linking](DevicePluginSupportProfiles/Linking.md)
+ * [mHealth](DevicePluginSupportProfiles/mHealth.md)
+ * [Pebble](DevicePluginSupportProfiles/Pebble.md)
+ * [SlackMessageHook](DevicePluginSupportProfiles/SlackMessageHook.md)
+ * [Sony Camera](DevicePluginSupportProfiles/Sony-Camera.md)
+ * [Sony SmartWatch](DevicePluginSupportProfiles/Sony-SmartWatch.md)
+ * [Sphero](DevicePluginSupportProfiles/Sphero.md)
+ * [Theta](DevicePluginSupportProfiles/Theta.md)
+ * [UVC](DevicePluginSupportProfiles/UVC.md)
+ * [WebRTC](DevicePluginSupportProfiles/WebRTC.md)
 * [[3. Device Plug-in OS Support Version]]
