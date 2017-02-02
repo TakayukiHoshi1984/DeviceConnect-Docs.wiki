@@ -1,6 +1,6 @@
 * [[1. Term Definition]]
 * [[2. Specification]]
-* [[3.DevicePlugin's Support Profile]]
+* [[3. DevicePlugin's Support Profile]]
  * [[AllJoyn(Light)]|AllJoyn-SupportProfiles]]
  * [[Android Wear|Android-Wear-SupportProfiles]]
  * [[AWSIoT|AWSIoT-SupportProfiles]]
@@ -27,4 +27,4 @@
  * [[Theta|Theta-SupportProfiles]]
  * [[UVC|UVC-SupportProfiles]]
  * [[WebRTC|WebRTC-SupportProfiles]]
-* [[3. Device Plug-in OS Support Version]]
+* [[4. Device Plug-in OS Support Version]]
