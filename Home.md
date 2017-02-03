@@ -1,8 +1,8 @@
 ## 目次
 
-* [[1. Term Definition]]
-* [[2. Specification]]
-* [[3. DevicePlugin's Support Profile]]
+* [[1. 用語定義|1. Term Definition]]
+* [[2. Device Connect 仕様|2. Specification]]
+* [[3. 各デバイスプラグインのプロファイルサポート状況|3. DevicePlugin's Support Profile]]
  * [[AllJoyn(Light)|AllJoyn-SupportProfiles]]
  * [[Android Wear|Android-Wear-SupportProfiles]]
  * [[AWSIoT|AWSIoT-SupportProfiles]]
