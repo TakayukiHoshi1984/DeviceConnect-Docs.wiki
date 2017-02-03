@@ -3,7 +3,7 @@
 * [[1. Term Definition]]
 * [[2. Specification]]
 * [[3. DevicePlugin's Support Profile]]
- * [[AllJoyn(Light)]|AllJoyn-SupportProfiles]]
+ * [[AllJoyn(Light)|AllJoyn-SupportProfiles]]
  * [[Android Wear|Android-Wear-SupportProfiles]]
  * [[AWSIoT|AWSIoT-SupportProfiles]]
  * [[ChromeCast|ChromeCast-SupportProfiles]]
