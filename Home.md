@@ -1,3 +1,6 @@
+## はじめに
+Device Connectシステムの説明します。
+
 ## 目次
 
 * [[1. 用語定義|1. Term Definition]]
