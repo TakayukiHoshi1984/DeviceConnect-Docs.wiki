@@ -12,7 +12,7 @@ Device Connect システムは、マルチOS、マルチプラットフォーム
 
 <div style="text-align:center">
     <a href="./images/specification/diagram.png" target="_blank">
-        <img src="./images/specification/diagram.png" border="0" width="600" style="max-width: 100%" alt="構成図">
+        ![リンクテキスト](images/specification/diagram.png)
     </a>
 </div>
 
