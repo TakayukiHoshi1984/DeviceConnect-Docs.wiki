@@ -1,5 +1,20 @@
-## はじめに
-Device Connectシステムの説明します。
+# はじめに
+Device Connect システムは、マルチOS、マルチプラットフォームのランタイム環境上において、スマートデバイスと接続するためのAPI (RESTful) を提供します。<br>
+これにより、スマートデバイスとの接続方法・連携方法の利便性を向上することを目的としています。
+
+ Device Connectシステムが提供する機能一覧は以下の通りです。
+
+* 連携可能な周辺機器一覧を表示する機能
+* 接続I/F（Bluetooth, BLE, Wi-Fi, NFC）の違いのわかりにくさの解消
+* 機器プロファイルによる統一的なAPI
+* ユーザによるアプリケーション認可機能
+* etc.
+
+<div style="text-align:center">
+    <a href="images/specification/diagram.png" target="_blank">
+        <img src="images/specification/diagram.png" border="0" width="600" style="max-width: 100%" alt="構成図">
+    </a>
+</div>
 
 ## 目次
 
@@ -32,4 +47,4 @@ Device Connectシステムの説明します。
  * [[Theta|Theta-SupportProfiles]]
  * [[UVC|UVC-SupportProfiles]]
  * [[WebRTC|WebRTC-SupportProfiles]]
-* [[4. Device Plug-in OS Support Version]]
+* [[4. デバイスプラグインOS対応一覧表|4. Device Plug-in OS Support Version]]
