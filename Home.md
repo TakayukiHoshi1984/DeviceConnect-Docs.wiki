@@ -20,7 +20,7 @@ Device Connect システムは、マルチOS、マルチプラットフォーム
 
 * [[1. 用語定義|1. Term Definition]]
 * [[2. Device Connect 仕様|2. Specification]]
-* [[3. デバイスプラグインのプロファイルサポート状況|3. DevicePlugin's Support Profile]]
+* [[3. プラグインのプロファイルサポート状況|3. DevicePlugin's Support Profile]]
  * [[AllJoyn(Light)|AllJoyn-SupportProfiles]]
  * [[Android Wear|Android-Wear-SupportProfiles]]
  * [[AWSIoT|AWSIoT-SupportProfiles]]
@@ -47,4 +47,4 @@ Device Connect システムは、マルチOS、マルチプラットフォーム
  * [[Theta|Theta-SupportProfiles]]
  * [[UVC|UVC-SupportProfiles]]
  * [[WebRTC|WebRTC-SupportProfiles]]
-* [[4. デバイスプラグインOS対応一覧表|4. Device Plug-in OS Support Version]]
+* [[4. プラグインOS対応一覧表|4. Device Plug-in OS Support Version]]
