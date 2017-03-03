@@ -1,6 +1,6 @@
 # はじめに
-Device Connect システムは、マルチOS、マルチプラットフォームのランタイム環境上において、スマートデバイスと接続するためのAPI (RESTful) を提供します。<br>
-これにより、スマートデバイスとの接続方法・連携方法の利便性を向上することを目的としています。
+Device Connect システムは、GotAPIの仕様に基づき、マルチOS、マルチプラットフォームのランタイム環境上において、各デバイスを操作するためのAPI (RESTful) を提供します。<br>
+これにより、各デバイスとの接続方法・連携方法の利便性を向上することを目的としています。
 
  Device Connectシステムが提供する機能一覧は以下の通りです。
 
@@ -16,6 +16,7 @@ Device Connect システムは、マルチOS、マルチプラットフォーム
     </a>
 </div>
 
+
 ## 目次
 
 * [[1. 用語定義|1. Term Definition]]
@@ -25,7 +26,6 @@ Device Connect システムは、マルチOS、マルチプラットフォーム
  * [[Android Wear|Android-Wear-SupportProfiles]]
  * [[AWSIoT|AWSIoT-SupportProfiles]]
  * [[ChromeCast|ChromeCast-SupportProfiles]]
- * [[DicePlus|DicePlus-SupportProfiles]]
  * [[F-PLUG|F-PLUG-SupportProfiles]]
  * [[Fabo|Fabo-SupportProfiles]]
  * [[HeartRate(BLE)|HeartRate-BLE-SupportProfiles]]
@@ -38,7 +38,6 @@ Device Connect システムは、マルチOS、マルチプラットフォーム
  * [[IRKit|IRKit-SupportProfiles]]
  * [[Kadecot|Kadecot-SupportProfiles]]
  * [[Linking|Linking-SupportProfiles]]
- * [[mHealth|mHealth-SupportProfiles]]
  * [[Pebble|Pebble-SupportProfiles]]
  * [[SlackMessageHook|SlackMessageHook-SupportProfiles]]
  * [[Sony Camera|Sony-Camera-SupportProfiles]]
