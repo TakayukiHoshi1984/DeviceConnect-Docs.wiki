@@ -1,5 +1,5 @@
 # Device Connect Manager
-Device Connect Managerは、OMA GotAPI v1.1で定義されているGotAPI Serverを実装したアプリケーションになります。<br>
+Device Connect Managerは、OMA GotAPI v1.1で定義されているGotAPI Serverを実装したアプリケーションになります。
 
 Device Connectシステムを使用するアプリケーションは、このDevice Connect Managerにアクセスして、様々なデバイスの操作します。
 

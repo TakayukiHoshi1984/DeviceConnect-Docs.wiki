@@ -1,5 +1,5 @@
-# GotAPIとは
-標準化団体 OMA (Open Mobile Alliance) にて Generic Open Terminal API Frameworkとして標準化された各サービス(デバイス)を操作するためのAPI仕様になります。<br>
+# GotAPI
+標準化団体 OMA (Open Mobile Alliance) にて Generic Open Terminal API Frameworkとして標準化された各サービス(デバイス)を操作するためのAPI仕様になります。
 
 詳しくは、[GotAPIの資料](http://www.openmobilealliance.org/release/GOTAPI/V1_1-20151215-C/OMA-ER-GotAPI-V1_1-20151215-C.pdf)を参照してください。
 

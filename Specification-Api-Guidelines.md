@@ -1,7 +1,7 @@
-# はじめに
+# API作成ガイドライン
 ここでは、Device Connect API を作成するためのガイドラインを解説します。
 
-## Device Connect API
+## Device Connect API とは
 各サービスの機能にアクセスするために Device Connect システムで定義したAPIです。
 
 Device Connect API は、プロファイル単位で Swagger 2.0 で規定されるフォーマットで記述します。<br>
@@ -25,7 +25,7 @@ Device Connect API は、プロファイル単位で Swagger 2.0 で規定され
 アプリケーション認可機能が無効に設定されている場合には、accessTokenを省略することができます。
 
 ### HTTPメソッド一覧
-Device Connect APIでは以下のHTTPメソッドをサポートしています。<br>
+Device Connect APIでは以下のHTTPメソッドをサポートしています。
 
 |HTTPメソッド|
 |:--|
@@ -205,10 +205,10 @@ PUT /gotapi/health/heart
 Device Connect APIへのリクエストに対するレスポンスは、以下の値を返します。
 
 * ステータスコードは、200で返します。
-* HTTPレスポンスヘッダのcontent typeには、application/jsonを返します。
+* HTTPレスポンスヘッダのContent Typeには、application/jsonを返します。
 * HTTPレスポンスボディには、JSONを返します。
 
-ただし、リソースにアクセスを行うfilesなどへのリクエストに対しては、バイナリを返却します。
+ただし、リソースにアクセスを行うfilesプロファイルなどへのリクエストに対しては、バイナリを返却します。
 
 ### 共通パラメータ
 Device Connect Managerからのレスポンスには以下のパラメータが返却される。
