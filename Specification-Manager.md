@@ -32,9 +32,11 @@ Device Connect Managerで使用するポートを監視を行い、Device Connec
 iOSでは、バックグラウンドでアプリケーションが動作することができないため、他のアプリケーションがなりすましすることができません。よって、この機能はAndroidにのみの仕様になります。
 
 ## 外部からの起動・停止
-Device Connect Managerは、URLスキームを使用して起動と停止を操作することができます。<br>
+Device Connect Managerは、URLスキームを使用して起動と停止を操作することができます。
 
-以下のURLスキームを呼び出すとDevice Connect Managerの起動・停止を確認する画面が表示されます。
+以下のURLスキームを呼び出すとDevice Connect Managerの起動・停止を行うことができます。
+
+### Android
 
 * Device Connect Manager 起動確認ダイアログを表示
 
@@ -65,13 +67,29 @@ Device Connect Managerは、URLスキームを使用して起動と停止を操�
 なお、本機能は、Device Connect Managerの設定画面で、有効・無効を設定することができます。<br>
 無効にされている場合には、勝手にDevice Connect Managerの起動・停止を行うことができずに、ユーザに対して確認を行う画面が表示されます。
 
+#### iOS
+
+* Device Connect Manager 起動
+
+```html
+<a href="gotapi://start?url={開いていたURL}"＞起動</a>
+```
+
+* Device Connect Manager 停止
+
+```html
+<a href="gotapi://stop"＞起動</a>
+```
+
 ## Device Connect API
-各サービスの機能にアクセスするために Device Connect システムで定義したAPIです。
+各サービスの機能にアクセスするために定義したAPIです。
 
 Device Connect API は、プロファイル単位で Swagger 2.0 で規定されるフォーマットで記述します。<br>
-各プロファイルの定義は、[こちら]()を参照してください。
+各プロファイルの定義は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Specs/)を参照してください。
 
 また、アプリケーションは、ServiceInformation APIで、その定義を取得することができ、サービスがサポートしているAPIを確認することができます。
+
+新規APIを作成する場合には、[API作成ガイドライン](Specification-Api-Guidelines)を参照してください。
 
 ### リクエストの定義
 リクエストは、RESTの仕様であるArchitectural Styles and the Design of Network-based Software Architectures CHAPTER 5 Representational State Transfer (REST)を参考にして、Device Connect APIを定義します。
@@ -243,6 +261,14 @@ WebSocketが接続されていても、イベント開始のAPIが呼び出さ�
 
 ### イベント通知
 
+プラグインは、登録されたイベントが発生したタイミングで、Device Connect Managerに通知を行います。<br>
+Device Connect Managerでは、通知を受け取ったイベントを指定されたWebSocketに対して送信します。
+
+<div style="text-align:center">
+    <a href="images/specification/sequence_event_notification.png" target="_blank">
+        <img src="images/specification/sequence_event_notification.png" border="0" width="450"alt="Open WebSocket" />
+    </a>
+</div>
 
 ## リソースアクセス
 アプリケーションとプラグイン間でのリソースのやりとりする機能を説明します。
@@ -327,3 +353,5 @@ Device Connect Managerとプラグイン間の通信は、Androidの場合には
         <img src="images/specification/sequence_stream_success.png" border="0" width="500"alt="Sequence of Streaming data" />
     </a>
 </div>
+
+アプリケーションは、レスポンスで受け取ったURIに対してアクセスを行い、リソースデータを受信します。
