@@ -101,10 +101,10 @@
     <td>×</td>
     <td>×</td>
   </tr>
-   <!-- Connect -->
+   <!-- Connection -->
   <tr>
-    <td rowspan=18>Connect</td>
-    <td rowspan=3>WiFi Connect API</td>
+    <td rowspan=18>Connection</td>
+    <td rowspan=3>WiFi Connection API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -120,13 +120,13 @@
     <td>×</td>
   </tr>
   <tr>
-    <td>WiFI Connect Status Change Event API</td>
+    <td>WiFI Connection Status Change Event API</td>
     <td>EVENT</td>
     <td>×</td>
     <td>×</td>
   </tr>
    <tr>
-    <td rowspan=3>Bluetooth Connect API</td>
+    <td rowspan=3>Bluetooth Connection API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -142,7 +142,7 @@
     <td>×</td>
   </tr>
   <tr>
-    <td> Bluetooth Connect Status Change Event API</td>
+    <td> Bluetooth Connection Status Change Event API</td>
     <td>EVENT</td>
     <td>×</td>
     <td>×</td>
@@ -159,7 +159,7 @@
     <td>×</td>
   </tr>
    <tr>
-    <td rowspan=3>NFC Connect API</td>
+    <td rowspan=3>NFC Connection API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -175,13 +175,13 @@
     <td>×</td>
   </tr>
   <tr>
-    <td>NFC Connect Status Change Event API</td>
+    <td>NFC Connection Status Change Event API</td>
     <td>EVENT</td>
     <td>×</td>
     <td>×</td>
   </tr>
    <tr>
-    <td rowspan=3>BLE Connect API</td>
+    <td rowspan=3>BLE Connection API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -197,7 +197,7 @@
     <td>×</td>
   </tr>
   <tr>
-    <td> BLE Connect Status Change Event API</td>
+    <td> BLE Connection Status Change Event API</td>
     <td>EVENT</td>
     <td>×</td>
     <td>×</td>
@@ -212,7 +212,7 @@
   </tr>
   <!-- File -->
   <tr>
-    <td rowspan=6>File</td>
+    <td rowspan=8>File</td>
     <td>File Send API</td>
     <td>POST</td>
     <td>×</td>
@@ -224,7 +224,13 @@
     <td>×</td>
     <td>×</td>
   </tr>
-   <tr>
+  <tr>
+    <td>File Move API</td>
+    <td>PUT</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+     <tr>
     <td>File List API</td>
     <td>GET</td>
     <td>×</td>
@@ -243,40 +249,14 @@
     <td>×</td>
   </tr>
   <tr>
+    <td>Move Directory API</td>
+    <td>PUT</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+    <tr>
     <td>Remove Directory API</td>
     <td>DELETE</td>
-    <td>×</td>
-    <td>×</td>
-  </tr>
-  <!-- File Descriptor-->
-  <tr>
-    <td rowspan=5>File Descriptor</td>
-    <td>FileDescriptor Open API</td>
-    <td>GET</td>
-    <td>×</td>
-    <td>×</td>
-  </tr>
-  <tr>
-    <td>FileDescriptor Close API</td>
-    <td>PUT</td>
-    <td>×</td>
-    <td>×</td>
-  </tr>
-   <tr>
-    <td>FileDescriptor Read API</td>
-    <td>GET</td>
-    <td>×</td>
-    <td>×</td>
-  </tr>
-  <tr>
-    <td>FileDescriptor Write API</td>
-    <td>PUT</td>
-    <td>×</td>
-    <td>×</td>
-  </tr>
-  <tr>
-    <td>FileDescriptor WatchFile Event API</td>
-    <td>EVENT</td>
     <td>×</td>
     <td>×</td>
   </tr>
@@ -504,7 +484,7 @@
     <td>×</td>
   </tr>
   <tr>
-    <td>Phone Connect API</td>
+    <td>Phone Connection API</td>
     <td>EVENT</td>
     <td>×</td>
     <td>×</td>
@@ -523,10 +503,10 @@
     <td>×</td>
     <td>×</td>
   </tr>
-  <!-- Settings -->
+  <!-- Setting -->
   <tr>
     <td rowspan=8>Settings</td>
-    <td rowspan=2>Volume Settings API</td>
+    <td rowspan=2>Volume Setting API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -537,7 +517,7 @@
     <td>×</td>
   </tr>
   <tr>
-    <td rowspan=2>Date Settings API</td>
+    <td rowspan=2>Date Setting API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -548,7 +528,7 @@
     <td>×</td>
   </tr>
   <tr>
-    <td rowspan=2>Display Light Settings API</td>
+    <td rowspan=2>Display Brightness Setting API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -559,7 +539,7 @@
     <td>×</td>
   </tr>
   <tr>
-    <td rowspan=2>Display Sleep Settings API</td>
+    <td rowspan=2>Display Sleep Setting API</td>
     <td>GET</td>
     <td>×</td>
     <td>×</td>
@@ -595,7 +575,7 @@
   </tr>
   <!-- Touch -->
   <tr>
-    <td rowspan=6>Touch</td>
+    <td rowspan=7>Touch</td>
     <td>Touch API</td>
     <td>EVENT</td>
     <td>×</td>
@@ -631,9 +611,15 @@
     <td>×</td>
     <td>×</td>
   </tr>
-  <!-- Key Event -->
   <tr>
-    <td rowspan=2>Key Event</td>
+    <td>Touch Change API</td>
+    <td>EVENT</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+    <!-- Key Event -->
+  <tr>
+    <td rowspan=3>Key Event</td>
     <td>Key Down Event API</td>
     <td>EVENT</td>
     <td>×</td>
@@ -641,6 +627,52 @@
   </tr>
   <tr>
     <td>Key Up Event API</td>
+    <td>EVENT</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td>Key Change Event API</td>
+    <td>EVENT</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+      <!-- Light -->
+  <tr>
+    <td rowspan=4>Light</td>
+    <td>Light List Get API</td>
+    <td>GET</td>
+    <td>x</td>
+    <td>x</td>
+  </tr>
+  <tr>
+    <td>Light On API</td>
+    <td>POST</td>
+    <td>x</td>
+    <td>x</td>
+  </tr>
+  <tr>
+    <td>Light Off API</td>
+    <td>DELETE</td>
+    <td>x</td>
+    <td>x</td>
+  </tr>
+  <tr>
+    <td>Light Status Change API</td>
+    <td>PUT</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+  <!-- Geolocation -->
+  <tr>
+    <td rowspan=3>Geolocation</td>
+    <td>Geolocation Get Current Position API</td>
+    <td>GET</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td>Geolocation Watch Position Event API</td>
     <td>EVENT</td>
     <td>×</td>
     <td>×</td>
@@ -657,10 +689,30 @@
     <td>Android</td>
     <td>iOS</td>
   </tr>
-  <!-- System -->
+  <!-- HumanDetection -->
   <tr>
-    <td rowspan=6>Human Detect</td>
-    <td rowspan=2>Body Detect API</td>
+      <td rowspan=8>Human Detection</td>
+    <td rowspan=2>Human Detection API</td>
+    <td>GET</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td>EVENT</td>
+    <td>○</td>
+    <td>×</td>
+  <tr>
+    <td rowspan=2>Body Detection API</td>
+    <td>GET</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td>EVENT</td>
+    <td>○</td>
+    <td>×</td>
+  <tr>
+    <td rowspan="2">Hand Detection API</td>
     <td>GET</td>
     <td>○</td>
     <td>×</td>
@@ -671,18 +723,7 @@
     <td>×</td>
   </tr>
   <tr>
-    <td rowspan="2">Hand Detect API</td>
-    <td>GET</td>
-    <td>○</td>
-    <td>×</td>
-  </tr>
-  <tr>
-    <td>EVENT</td>
-    <td>○</td>
-    <td>×</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Face Detect API</td>
+    <td rowspan="2">Face Detection API</td>
     <td>GET</td>
     <td>○</td>
     <td>×</td>
