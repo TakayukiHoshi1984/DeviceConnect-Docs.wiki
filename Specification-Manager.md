@@ -44,6 +44,8 @@ Device Connect Managerは、URLスキームを使用して起動と停止を操�
 <a href=intent://start/activity#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">起動</a>
 ```
 
+URLスキームを呼び出した時にManagerが起動している場合には、起動確認ダイアログは表示しません。
+
 * Device Connect Manager 停止確認ダイアログを表示
 
 ```html
