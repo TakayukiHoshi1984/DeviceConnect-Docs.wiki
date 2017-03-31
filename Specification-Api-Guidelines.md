@@ -5,7 +5,7 @@
 各サービスの機能にアクセスするために Device Connect システムで定義したAPIです。
 
 Device Connect API は、プロファイル単位で Swagger 2.0 で規定されるフォーマットで記述します。<br>
-各プロファイルの定義は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Spec/)を参照してください。
+各プロファイルの定義は、[DeviceConnect-Spec](https://github.com/DeviceConnect/DeviceConnect-Spec/) を参照してください。
 
 また、アプリケーションは、ServiceInformation APIで、その定義を取得することができ、サービスがサポートしているAPIを確認することができます。
 
