@@ -16,6 +16,8 @@ Device Connect システムは、GotAPIの仕様に基づき、マルチOS、マ
     </a>
 </div>
 
+## APIリファレンス
+Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/TakayukiHoshi1984/DeviceConnect-Spec/wiki/Device-Connect-API-Reference) に移動しました。
 
 ## 目次
 
