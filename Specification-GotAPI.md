@@ -135,7 +135,7 @@ Origin: www.example.com
 }
 ```
 
-###ServiceInformation API
+### ServiceInformation API
 GotAPI Serverからサービス(デバイス)の詳細な情報を取得する機能を提供します。
 
 例) ServiceDiscoveryで発見したサービスのidを指定して詳細な情報を取得します。
