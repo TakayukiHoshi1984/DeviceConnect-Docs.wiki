@@ -687,9 +687,8 @@
     <td>Android</td>
     <td>iOS</td>
   </tr>
-  <!-- PowerMeter -->
   <tr>
-    <td rowspan=5>PowerMeter</td>
+    <td rowspan=7>PowerMeter</td>
     <td>PowerMeter Get Power State API</td>
     <td>GET</td>
     <td>×</td>
@@ -708,6 +707,12 @@
     <td>×</td>
   </tr>
   <tr>
+    <td>PowerMeter Set Date API</td>
+    <td>PUT</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+  <tr>
     <td>PowerMeter Get Integrated Power Value API</td>
     <td>GET</td>
     <td>○</td>
@@ -717,6 +722,12 @@
     <td>PowerMeter Get Instantaneous Power Value API</td>
     <td>GET</td>
     <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td>PowerMeter Get Instantaneous Current Value API</td>
+    <td>GET</td>
+    <td>×</td>
     <td>×</td>
   </tr>
   <!-- Temperature -->
