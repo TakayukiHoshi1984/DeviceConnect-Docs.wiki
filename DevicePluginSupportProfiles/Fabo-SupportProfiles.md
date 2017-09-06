@@ -736,4 +736,54 @@
     <td>○</td>
     <td>×</td>
   </tr>
+  <!-- Fabo -->
+  <tr>
+    <td rowspan=8>FaBo</td>
+    <td >Get virtual service list API</td>
+    <td>GET</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td >Create a new virtual service API</td>
+    <td>POST</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td >Update virtual service name API</td>
+    <td>PUT</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td >Delete virtual service API</td>
+    <td>DELETE</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td >Get profile list</td>
+    <td>GET</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td >Add profile API</td>
+    <td>POST</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td >Update profile API</td>
+    <td>PUT</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td >Delete profile API</td>
+    <td>DELETE</td>
+    <td>○</td>
+    <td>×</td>
+  </tr>
 </table>
