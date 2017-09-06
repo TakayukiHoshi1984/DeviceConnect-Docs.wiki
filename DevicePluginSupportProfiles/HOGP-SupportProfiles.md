@@ -1,4 +1,4 @@
-# Linking DevicePlugin
+# HOGP DevicePlugin
 
 ## 1.標準プロファイル
 <table>
