@@ -689,7 +689,7 @@
   </tr>
   <!-- PowerMeter -->
   <tr>
-    <td rowspan=6>PowerMeter</td>
+    <td rowspan=7>PowerMeter</td>
     <td>PowerMeter Get Power State API</td>
     <td>GET</td>
     <td>○</td>
@@ -704,6 +704,12 @@
   <tr>
     <td>PowerMeter Power Off API</td>
     <td>DELETE</td>
+    <td>×</td>
+    <td>×</td>
+  </tr>
+  <tr>
+    <td>PowerMeter Set Date API</td>
+    <td>PUT</td>
     <td>×</td>
     <td>×</td>
   </tr>
