@@ -732,10 +732,16 @@
     <td>×</td>
   </tr>
   <!-- Device -->
-<tr>
-    <td rowspan=1>Device</td>
-    <td>Pairing API</td>
+  <tr>
+    <td rowspan=2>Device</td>
+    <td>Pairing Connect API</td>
     <td>POST</td>
+    <td>○</td>
+    <td>x</td>
+  </tr>
+  <tr>
+    <td>Pairing Disconnect API</td>
+    <td>DELETE</td>
     <td>○</td>
     <td>x</td>
   </tr>
