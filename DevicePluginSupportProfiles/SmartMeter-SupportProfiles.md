@@ -524,7 +524,7 @@
   </tr>
   <tr>
     <td>PUT</td>
-    <td>○</td>
+    <td>×</td>
     <td>×</td>
   </tr>
   <tr>
