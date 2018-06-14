@@ -349,7 +349,7 @@ Device Connect Managerは、自身のWebサーバのURIに変換して、アプ�
 
 Device Connect Managerとプラグイン間の通信は、Androidの場合には、ContentProvider、iOSの場合には、NSFileHandleを使用します。
 
-#### Weサーバ経由
+#### Webサーバ経由
 プラグイン側でWebサーバを起動して、そのURIをアプリケーションに返却します。
 
 <div style="text-align:center">
