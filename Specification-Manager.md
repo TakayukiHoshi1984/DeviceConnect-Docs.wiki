@@ -1,7 +1,7 @@
 # Device Connect Manager
 Device Connect Managerは、OMA GotAPI v1.1で定義されているGotAPI Serverを実装したアプリケーションになります。
 
-Device Connectシステムを使用するアプリケーションは、このDevice Connect Managerにアクセスして、様々なデバイスの操作します。
+Device Connectシステムを使用するアプリケーションは、このDevice Connect Managerにアクセスして、様々なデバイスを操作します。
 
 ## Device Connect セキュリティ
 Device Connect Managerでは、GotAPIのセキュリティ以外にも以下の制限を設けています。
@@ -87,7 +87,7 @@ URLスキームを呼び出した時にManagerが起動している場合には�
 各サービスの機能にアクセスするために定義したAPIです。
 
 Device Connect API は、プロファイル単位で Swagger 2.0 で規定されるフォーマットで記述します。<br>
-各プロファイルの定義は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Specs/)を参照してください。
+各プロファイルの定義は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Spec)を参照してください。
 
 また、アプリケーションは、ServiceInformation APIで、その定義を取得することができ、サービスがサポートしているAPIを確認することができます。
 
