@@ -31,58 +31,6 @@ Device Connect Managerで使用するポートを監視を行い、Device Connec
 
 iOSでは、バックグラウンドでアプリケーションが動作することができないため、他のアプリケーションがなりすましすることができません。よって、この機能はAndroidにのみの仕様になります。
 
-## 外部からの起動・停止
-Device Connect Managerは、URLスキームを使用して起動と停止を操作することができます。
-
-以下のURLスキームを呼び出すとDevice Connect Managerの起動・停止を行うことができます。
-
-### Android
-
-* Device Connect Manager 起動確認ダイアログを表示
-
-```html
-<a href=intent://start/activity#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">起動</a>
-```
-
-URLスキームを呼び出した時にManagerが起動している場合には、起動確認ダイアログは表示しません。
-
-* Device Connect Manager 停止確認ダイアログを表示
-
-```html
-<a href="intent://stop/activity#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">停止</a>
-```
-
-また、ユーザ確認なしでDevcie Connect Managerの起動・停止を行うこともできます。
-
-* Device Connect Manager 起動
-
-```html
-<a href=intent://start/server#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">起動</a>
-```
-
-* Device Connect Manager 停止
-
-```html
-<a href="intent://stop/server#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">停止</a>
-```
-
-なお、本機能は、Device Connect Managerの設定画面で、有効・無効を設定することができます。<br>
-無効にされている場合には、勝手にDevice Connect Managerの起動・停止を行うことができずに、ユーザに対して確認を行う画面が表示されます。
-
-### iOS
-
-* Device Connect Manager 起動
-
-```html
-<a href="gotapi://start?url={開いていたURL}"＞起動</a>
-```
-
-* Device Connect Manager 停止
-
-```html
-<a href="gotapi://stop"＞起動</a>
-```
-
 ## Device Connect API
 各サービスの機能にアクセスするために定義したAPIです。
 
@@ -359,3 +307,55 @@ Device Connect Managerとプラグイン間の通信は、Androidの場合には
 </div>
 
 アプリケーションは、レスポンスで受け取ったURIに対してアクセスを行い、リソースデータを受信します。
+
+## 外部からの起動・停止
+Device Connect Managerは、URLスキームを使用して起動と停止を操作することができます。
+
+以下のURLスキームを呼び出すとDevice Connect Managerの起動・停止を行うことができます。
+
+### Android
+
+* Device Connect Manager 起動確認ダイアログを表示
+
+```html
+<a href=intent://start/activity#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">起動</a>
+```
+
+URLスキームを呼び出した時にManagerが起動している場合には、起動確認ダイアログは表示しません。
+
+* Device Connect Manager 停止確認ダイアログを表示
+
+```html
+<a href="intent://stop/activity#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">停止</a>
+```
+
+また、ユーザ確認なしでDevcie Connect Managerの起動・停止を行うこともできます。
+
+* Device Connect Manager 起動
+
+```html
+<a href=intent://start/server#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">起動</a>
+```
+
+* Device Connect Manager 停止
+
+```html
+<a href="intent://stop/server#Intent;scheme=gotapi;package=org.deviceconnect.android.manager;end">停止</a>
+```
+
+なお、本機能は、Device Connect Managerの設定画面で、有効・無効を設定することができます。<br>
+無効にされている場合には、勝手にDevice Connect Managerの起動・停止を行うことができずに、ユーザに対して確認を行う画面が表示されます。
+
+### iOS
+
+* Device Connect Manager 起動
+
+```html
+<a href="gotapi://start?url={開いていたURL}"＞起動</a>
+```
+
+* Device Connect Manager 停止
+
+```html
+<a href="gotapi://stop"＞起動</a>
+```
