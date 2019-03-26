@@ -359,3 +359,19 @@ URLスキームを呼び出した時にManagerが起動している場合には�
 ```html
 <a href="gotapi://stop"＞起動</a>
 ```
+
+## 静的HTTPサーバーのページを表示
+Android 版 Device Connect Manager は 静的HTTPサーバー も提供しますが、その ホスト名 (IP アドレスとポート番号の組み合わせ) はユーザーの設定によって変更されます。よって、基本的には、静的HTTPサーバーのホスト名は設定画面で確認しますが、ユーザーにとって若干の手間を要します。
+
+そのホスト名を自動的に解決し、既定のブラウザ上で静的HTTPサーバーのページを表示するためのURIスキームを `gotapi://shortcut` として定義します。
+
+```
+$ adb shell am start -n org.deviceconnect.android.manager/.DConnectHostResolver -d gotapi://shortcut/path/to/page
+```
+
+上記のようなインテントを Device Connect Manager に対して送信すると、下記のようにURLを変換した上で、ブラウザで表示させることができます。
+
+例: ホスト名が 192.168.x.x:8080 の場合<br>
+gotapi://shortcut/path/to/page<br>
+　↓<br>
+http://192.168.x.x:8080/path/to/page
