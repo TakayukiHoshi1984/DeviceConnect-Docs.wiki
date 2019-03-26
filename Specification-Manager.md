@@ -69,7 +69,7 @@ URLスキームを呼び出した時にManagerが起動している場合には�
 なお、本機能は、Device Connect Managerの設定画面で、有効・無効を設定することができます。<br>
 無効にされている場合には、勝手にDevice Connect Managerの起動・停止を行うことができずに、ユーザに対して確認を行う画面が表示されます。
 
-#### iOS
+### iOS
 
 * Device Connect Manager 起動
 
